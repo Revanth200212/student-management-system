@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 20px;
+            width: 80%;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Student Management</h2>
+
+<input type="hidden" id="studentId">
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="email" id="email" placeholder="Enter Email">
+<input type="number" id="age" placeholder="Enter Age">
+<input type="text" id="course" placeholder="Enter Course">
+
+<br>
+
+<button id="addBtn" onclick="addStudent()">Add Student</button>
+<button id="updateBtn" class="hidden" onclick="updateStudent()">Update</button>
+<button id="cancelBtn" class="hidden" onclick="cancelEdit()">Cancel</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="studentTable">
+    </tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
